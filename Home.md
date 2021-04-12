@@ -2,19 +2,20 @@ Welcome to the FinalProj wiki!
 
 1. clone the repo
 
-git clone...
+   git clone https://github.com/357Project/FinalProj.git
 
 2. go to the root directory and build the docker
 
-    cd FinalProj
+    cd FinalProj/
     docker-compose build
     docker-compose up
 
-3. open the cli and make migrations
+3. open the CLI and make the migrations
 
     python manage.py migrate
 
 4. create a super user
+
     python manage.py createsuperuser
 
 5. run the docker
